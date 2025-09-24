@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pendaftaran</title>
+</head>
+<body>
+  <h1>Formulir Pendaftaran</h1>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="#jenis-link">Jenis Link</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+  <!-- Tag form dengan method POST -->
+  <form action="proses.php" method="post">
+
+    <!-- Input teks -->
+    <label for="nama">Nama Lengkap:</label><br>
+    <input type="text" id="nama" name="nama"><br><br>
+
+    <!-- Input email -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <!-- Input password -->
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"><br><br>
+
+    <!-- Radio button -->
+    <label>Jenis Kelamin:</label><br>
+    <input type="radio" id="laki" name="gender" value="Laki-laki">
+    <label for="laki">Laki-laki</label>
+    <input type="radio" id="perempuan" name="gender" value="Perempuan">
+    <label for="perempuan">Perempuan</label><br><br>
+
+    <!-- Checkbox -->
+    <label>Hobi:</label><br>
+    <input type="checkbox" id="membaca" name="hobi" value="Membaca">
+    <label for="membaca">Membaca</label>
+    <input type="checkbox" id="olahraga" name="hobi" value="Olahraga">
+    <label for="olahraga">Olahraga</label>
+    <input type="checkbox" id="musik" name="hobi" value="Musik">
+    <label for="musik">Musik</label><br><br>
+
+    <!-- Dropdown -->
+    <label for="jurusan">Jurusan:</label><br>
+    <select id="jurusan" name="jurusan">
+      <option value="RPL">Rekayasa Perangkat Lunak</option>
+      <option value="TKJ">Teknik Komputer & Jaringan</option>
+      <option value="MM">Multimedia</option>
+    </select><br><br>
+
+    <!-- Textarea -->
+    <label for="pesan">Pesan:</label><br>
+    <textarea id="pesan" name="pesan" rows="4" cols="40"></textarea><br><br>
+
+    <!-- Tombol kirim -->
+    <input type="submit" value="Kirim">
+    <input type="reset" value="Reset">
+
+  </form>
+</body>
+</html>
